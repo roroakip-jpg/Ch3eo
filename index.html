@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+    <title>Ch3e.o DIY</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header Website -->
+    <header>
+        <h1>Che3.o DIY</h1>
+        <p>
+            UMKM yang menghadirkan customisasi model sesuai dengan
+            <b>vibes</b> anda setiap harinya.
+        </p>
+    </header>
+
+    <!-- Menu Navigasi -->
+    <nav>
+        <a href="index.html">Beranda</a> |
+        <a href="about.html">Tentang Kami</a> |
+        <a href="#produk">Produk</a> |
+        <a href="#custom">Custom</a> |
+        <a href="contact.html">Kontak</a>
+    </nav>
+
+    <!-- Banner / Logo -->
+    <section>
+        <img src="banner.jpg.jpg" alt="Che3.o DIY" width="20%">
+
+        <h2>Hai Baddie!!</h2>
+
+        <p>
+            Che3.o DIY sekarang hadir untuk membantu melengkapi
+            aksesoris di <i>hari istimewa</i> anda.
+        </p>
+
+        <p>
+            <u>Handmade</u>, unik, dan dapat disesuaikan dengan
+            gaya kamu.
+        </p>
+    </section>
+
+    <!-- Produk -->
+    <section id="produk">
+        <h2>Produk Unggulan</h2>
+
+        <ul>
+            <li>Gelang</li>
+            <li>Cincin</li>
+            <li>Kalung</li>
+            <li>Anting</li>
+        </ul>
+    </section>
+
+    <!-- Cara Pemesanan -->
+    <section id="custom">
+        <h2>Cara Custom Produk</h2>
+
+        <ol>
+            <li>Pilih jenis aksesoris.</li>
+            <li>Pilih warna dan model.</li>
+            <li>Tentukan desain yang diinginkan.</li>
+            <li>Hubungi Che3.o untuk melakukan pemesanan.</li>
+        </ol>
+    </section>
+
+    <!-- Tabel Produk -->
+    <section>
+        <h2>Daftar Produk dan Harga</h2>
+
+        <table border="1">
+            <tr>
+                <th>No</th>
+                <th>Produk</th>
+                <th>Harga</th>
+            </tr>
+
+            <tr>
+                <td>1</td>
+                <td>Gelang</td>
+                <td>Rp15.000</td>
+            </tr>
+
+            <tr>
+                <td>2</td>
+                <td>Cincin</td>
+                <td>Rp10.000</td>
+            </tr>
+
+            <tr>
+                <td>3</td>
+                <td>Kalung</td>
+                <td>Rp25.000</td>
+            </tr>
+
+            <tr>
+                <td>4</td>
+                <td>Anting</td>
+                <td>Rp20.000</td>
+            </tr>
+        </table>
+    </section>
+
+    <!-- Link Eksternal -->
+    <section>
+        <h2>Temukan Kami</h2>
+
+        <p>
+            Kunjungi Instagram kami:
+            <a href="https://www.instagram.com/ch3e.o/" target="_blank">
+                Instagram Che3.o
+            </a>
+        </p>
+    </section>
+
+    <!-- Iframe -->
+    <section>
+        <h2>Lokasi</h2>
+
+        <iframe
+            src="https://www.google.com/maps?q=Pekalongan&output=embed"
+            width="600"
+            height="300">
+        </iframe>
+    </section>
+
+    <!-- Form Kontak -->
+    <section>
+        <h2>Hubungi Kami</h2>
+
+        <form>
+            Nama:
+            <input type="text" name="nama">
+            <br><br>
+
+            Email:
+            <input type="text" name="email">
+            <br><br>
+
+            Pilihan Produk:
+            <select name="produk">
+                <option>Gelang</option>
+                <option>Cincin</option>
+                <option>Kalung</option>
+                <option>Anting</option>
+            </select>
+            <br><br>
+
+            Pesan:
+            <br>
+            <textarea name="pesan"></textarea>
+            <br><br>
+
+            <input type="submit" value="Kirim">
+        </form>
+    </section>
+    
+<!-- Kategori Usia Pelanggan -->
+<div>
+    <h2>Kategori Usia Pelanggan</h2>
+
+    <input type="number" id="usia" placeholder="Masukkan usia">
+    <button onclick="cekUsia()">Cek Usia</button>
+
+    <p id="hasilUsia"></p>
+</div>
+
+
+<!-- Testimoni Pelanggan -->
+<div>
+    <h2>Testimoni Pelanggan</h2>
+
+    <div id="daftarTestimoni"></div>
+</div>
+
+
+
+<!-- Hitung Total Belanja -->
+<div>
+    <h2>Hitung Total Belanja</h2>
+
+    <form id="formBelanja">
+        <h3>Gelang</h3>
+        <label>Harga:</label>
+        <input type="number" id="hargaGelang" placeholder="Harga gelang">
+        <label>Jumlah:</label>
+        <input type="number" id="jumlahGelang" placeholder="Jumlah gelang">
+
+        <h3>Kalung</h3>
+        <label>Harga:</label>
+        <input type="number" id="hargaKalung" placeholder="Harga kalung">
+        <label>Jumlah:</label>
+        <input type="number" id="jumlahKalung" placeholder="Jumlah kalung">
+
+        <h3>Keychain</h3>
+        <label>Harga:</label>
+        <input type="number" id="hargaKeychain" placeholder="Harga keychain">
+        <label>Jumlah:</label>
+        <input type="number" id="jumlahKeychain" placeholder="Jumlah keychain">
+
+        <button type="submit">Hitung Total</button>
+    </form>
+
+    <h3 id="hasilTotal"></h3>
+</div>
+<!-- Footer -->
+    <footer>
+        <p>
+            Indonesia bersama produk <strong>handmade</strong>.
+        </p>
+        <p>
+            © 2026 Che3.o DIY
+        </p>
+    </footer>
+<script src="script.js"></script>
+</body>
+</html>

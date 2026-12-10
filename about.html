@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="id">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Kontak - Che3.o DIY</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+
+        <header>
+            <img src="images/logo.png" alt="Logo Che3.o DIY" class="logo">
+            <h1>Che3.o DIY</h1>
+            <p>Hubungi kami untuk informasi lebih lanjut.</p>
+        </header>
+        <nav>
+            <a href="index.html">Beranda</a> |
+            <a href="about.html">Tentang Kami</a> |
+            <a href="index.html#produk">Produk</a> |
+            <a href="index.html#galeri">Galeri</a> |
+            <a href="kontak.html">Kontak</a>
+        </nav>
+
+        <section>
+            <h2>Informasi Kontak</h2>
+            <ul>
+                <li><strong>Alamat:</strong> Jl. Che3.o DIY No. 170607, Pemalang, Jawa Tengah</li>
+                <li><strong>No. Telepon / WhatsApp:</strong> 0812-3456-7890</li>
+                <li><strong>Email:</strong> Che3.o DIY@email.com</li>
+                <li><strong>Jam Operasional:</strong> Setiap hari, 08.00 - 21.00 WIB</li>
+            </ul>
+
+            <h2>Media Sosial</h2>
+            <ul> 
+                <li>Instagram: <a href="#" target="_blank">@Ch3e.o.o DIY</a></li>
+                <li>TikTok: <a href="#" target="_blank">@Ch3e.o DIY</a></li>
+                <li>Facebook: <a href="#" target="_blank">Ch3e.o DIY</a></li>
+            </ul>
+
+            <h2>Kirim Pesan</h2>
+            <form id="contact-form">
+                <label for="nama">Nama:</label><br>
+                <input type="text" id="nama" name="nama" required><br><br>
+
+                <label for="pesan">Pesan:</label><br>
+                <textarea id="pesan" name="pesan" rows="4" required></textarea><br><br>
+
+               <button type="submit">Kirim</button> 
+            </form>
+            <p id="form=status"></p>
+        </section>
+
+         <script src="script.js"></script>
+
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak - Ch3e.o DIY</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <h1>Hubungi Ch3e.o DIY</h1>
+
+    <p>
+        Silakan isi formulir berikut jika ingin bertanya
+        atau menyampaikan pesan kepada kami.
+    </p>
+
+    <form id="formKontak" novalidate>
+
+        <!-- Nama -->
+        <label for="nama">Nama:</label>
+        <input type="text" id="nama" placeholder="Masukkan nama">
+
+        <!-- Email -->
+        <label for="email">Email:</label>
+        <input type="email" id="email" placeholder="Masukkan email">
+
+        <!-- Nomor HP -->
+        <label for="nomorHP">Nomor HP:</label>
+        <input type="tel" id="nomorHP"
+        placeholder="Masukkan nomor HP">
+
+        <!-- Kategori Pesan -->
+        <label for="kategori">Kategori Pesan:</label>
+        <select id="kategori">
+            <option value="umum">Umum</option>
+            <option value="produk">Produk</option>
+            <option value="kerjasama">Kerja Sama</option>
+        </select>
+
+        <!-- Pesan -->
+        <label for="pesan">Pesan:</label>
+        <textarea id="pesan" rows="5"
+        placeholder="Tulis pesan kamu..."></textarea>
+
+        <!-- Tempat pesan error dan sukses -->
+        <p id="errorMsg"></p>
+        <p id="successMsg"></p>
+
+        <!-- Tombol -->
+        <button type="submit">Kirim Pesan</button>
+
+        <button type="button" id="clearData">
+            Clear Data
+        </button>
+
+    </form>
+
+    <script src="kontak.js"></script>
+    <!-- Footer berisi identitas mahasiswa -->
+         <footer>
+            <p>&copy; 2025 Che3.o DIY. Semua hak dilindungi.</p>
+            <hr>
+            <p>
+               Nama: Akip Roro Mundingsari <br>
+               NIM: 40425132 <br>
+               Program Studi: S1 Bisnis Digital <br>
+               Mata Kuliah: BSD113 Web Programming 
+            </p>
+         </footer>
+
+    </body>
+</html>
